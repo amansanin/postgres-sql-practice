@@ -7,6 +7,7 @@ A small PostgreSQL practice project for learning table creation, primary keys, f
 - `01_schema.sql` creates the sample tables and data.
 - `02_queries.sql` contains clean query examples arranged by topic.
 - `03_joins_case_coalesce.sql` practises joins, `CASE`, and `COALESCE`.
+- `04_samson_foreign_keys_joins.sql` contains your completed `samson` database practice.
 
 ## Run it
 
